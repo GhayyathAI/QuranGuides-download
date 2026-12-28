@@ -1,6 +1,267 @@
-<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>إن هذا القرآن يهدي للتي هي أقوم</title>
-<style>body{margin:0;background:linear-gradient(160deg,#46141f,#7a2e3b);min-height:100vh;color:#2e2620;font-family:serif;text-align:center;line-height:2;padding:24px 14px;box-sizing:border-box}main{max-width:520px;margin:auto;background:#fffdf8;border-radius:26px;padding:26px 18px;border:2px solid #c29a5f}img{width:120px;border-radius:26px}h1{color:#6f2633;font-size:24px}ul{list-style:none;padding:0}li{background:#f7eee0;border-radius:12px;margin:8px 0;padding:6px}a{display:block;padding:13px;border-radius:16px;margin-top:12px;text-decoration:none;font-size:19px;background:#6f2633;color:#fff}a.w{background:#247b50}</style>
-<main><img src="icon.png" alt=""><h1>إن هذا القرآن يهدي للتي هي أقوم</h1><p>من تفسير أضواء البيان للشيخ محمد الأمين الشنقيطي رحمه الله</p>
-<ul><li>يعمل دون إنترنت</li><li>فهرس وبحث</li><li>حفظ موضع القراءة</li><li>تكبير الخط ونسخ ومشاركة</li></ul>
-<a href="https://github.com/GhayyathAI/QuranGuides-download/releases/latest/download/QuranGuides.apk">التنزيل الآن</a><a class="w" href="https://wa.me/967778480055">التواصل مع المطور</a>
-<p>برمجة وتطوير: محمد عبد الرحمن غياث</p></main></html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#451923">
+<meta name="description" content="تعرّف على تطبيق إن هذا القرآن يهدي للتي هي أقوم ومميزاته وحمّله الآن.">
+<title>إن هذا القرآن يهدي للتي هي أقوم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+:root{
+ --wine:#451923;
+ --wine2:#672d3a;
+ --gold:#d1ae70;
+ --cream:#f7f1e7;
+ --paper:#fffdf9;
+ --ink:#342722;
+ --muted:#81736a;
+ --line:#e9dfd1;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--cream);color:var(--ink);
+ font-family:"IBM Plex Sans Arabic",sans-serif;
+ line-height:1.9;
+}
+a{text-decoration:none}
+.container{width:min(1080px,90%);margin:auto}
+.hero{
+ background:
+ radial-gradient(circle at 12% 20%,#8d596044,transparent 30%),
+ linear-gradient(135deg,#35121b,#682c3a 65%,#451923);
+ color:white;position:relative;overflow:hidden;
+}
+.hero:before,.hero:after{
+ content:"";position:absolute;border:1px solid #d1ae7030;
+ border-radius:50%;pointer-events:none;
+}
+.hero:before{width:430px;height:430px;top:-280px;left:-120px}
+.hero:after{width:260px;height:260px;bottom:-190px;right:-90px}
+nav{
+ height:82px;display:flex;align-items:center;
+ justify-content:space-between;position:relative;z-index:2;
+}
+.brand{color:#f3dba9;font-weight:700;font-size:16px}
+.nav-contact{
+ border:1px solid #ffffff55;border-radius:30px;
+ padding:8px 17px;color:#fff7e9;font-size:13px;
+}
+.hero-content{
+ min-height:510px;display:grid;
+ grid-template-columns:1.3fr .7fr;
+ align-items:center;gap:45px;padding:48px 0 90px;
+ position:relative;z-index:1;
+}
+.kicker{color:#e8c98b;font-size:14px}
+h1{
+ font-family:"Amiri",serif;
+ font-size:clamp(42px,6.5vw,72px);
+ line-height:1.3;margin:14px 0;color:#fff8ed;
+}
+.hero-text{color:#e9dcd5;font-size:17px;max-width:610px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.btn{
+ display:inline-flex;justify-content:center;align-items:center;
+ gap:8px;padding:12px 23px;border-radius:10px;
+ font-weight:700;transition:.2s;
+}
+.btn:hover{transform:translateY(-3px)}
+.btn-gold{background:var(--gold);color:#321d17}
+.btn-outline{border:1px solid #ffffff77;color:white}
+.visual{
+ display:flex;justify-content:center;align-items:center;
+ position:relative;min-height:300px;
+}
+.orbit{
+ width:265px;height:265px;border:1px solid #d1ae7060;
+ border-radius:50%;display:grid;place-items:center;
+ position:relative;
+}
+.orbit:before{
+ content:"";position:absolute;inset:15px;
+ border:1px dashed #d1ae7055;border-radius:50%;
+}
+.moon{
+ position:absolute;width:75px;height:75px;
+ border-radius:50%;box-shadow:inset -17px 0 0 0 var(--gold);
+ transform:rotate(-25deg);top:8px;right:18px;
+}
+.app-icon{
+ width:165px;height:165px;object-fit:contain;
+ border-radius:35px;padding:8px;background:#fffdf9;
+ box-shadow:0 20px 55px #16070c65;
+}
+.spark{
+ position:absolute;color:var(--gold);font-size:20px;
+}
+.s1{top:15%;left:15%}.s2{bottom:16%;right:9%}
+section{padding:76px 0}
+.section-title{
+ font-family:"Amiri",serif;font-size:38px;
+ color:var(--wine);text-align:center;margin:0 0 8px;
+}
+.section-sub{
+ color:var(--muted);text-align:center;
+ max-width:650px;margin:0 auto 34px;
+}
+.about-card{
+ max-width:850px;margin:auto;text-align:center;
+ background:var(--paper);border:1px solid var(--line);
+ border-radius:20px;padding:32px;
+ box-shadow:0 12px 35px #4a2b1710;
+}
+.about-card p{margin:0;font-size:17px;color:#5b4b42}
+.features{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+}
+.feature{
+ display:flex;align-items:flex-start;gap:16px;
+ padding:23px;background:var(--paper);
+ border:1px solid var(--line);border-radius:16px;
+}
+.feature-icon{
+ width:48px;height:48px;flex:none;
+ display:grid;place-items:center;
+ border-radius:14px;background:#f1e5d2;
+ color:var(--wine);font-size:22px;
+}
+.feature h3{margin:0 0 4px;color:var(--wine);font-size:17px}
+.feature p{margin:0;color:var(--muted);font-size:14px}
+.download{
+ background:linear-gradient(135deg,#35121b,#672d3a);
+ color:white;text-align:center;position:relative;overflow:hidden;
+}
+.download .section-title{color:#fff3dc}
+.download .section-sub{color:#e8d7ce}
+.download-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+footer{
+ background:#2d1118;color:#e7d9ce;text-align:center;padding:27px 15px;
+}
+footer strong{color:#e4c17f}
+footer small{display:block;color:#c4b2a8;margin-top:5px}
+@media(max-width:760px){
+ .hero-content{grid-template-columns:1fr;text-align:center;gap:25px;padding:42px 0 65px}
+ .hero-text{margin:auto}
+ .actions{justify-content:center}
+ .visual{min-height:220px;grid-row:1}
+ .orbit{width:205px;height:205px}
+ .app-icon{width:125px;height:125px;border-radius:27px}
+ .moon{width:57px;height:57px;box-shadow:inset -13px 0 0 var(--gold)}
+ .features{grid-template-columns:1fr}
+ section{padding:58px 0}
+}
+@media(max-width:420px){
+ nav{height:68px}
+ .brand{font-size:13px}
+ .nav-contact{font-size:12px;padding:6px 11px}
+ .section-title{font-size:32px}
+ .about-card{padding:22px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+ <div class="container">
+  <nav>
+   <a class="brand" href="#">✦ هداية القرآن</a>
+   <a class="nav-contact" href="https://wa.me/967778480055" target="_blank" rel="noopener">تواصل مع المطور</a>
+  </nav>
+
+  <div class="hero-content">
+   <div>
+    <div class="kicker">تجربة قراءة عربية أنيقة</div>
+    <h1>إن هذا القرآن<br>يهدي للتي هي أقوم</h1>
+    <p class="hero-text">
+     تطبيق يقرّب إليك مادة علمية من كتاب أضواء البيان،
+     في واجهة مريحة تساعدك على القراءة والتنقل والاطلاع.
+    </p>
+    <div class="actions">
+     <a class="btn btn-gold" href="https://github.com/GhayyathAI/QuranGuides-download/releases/latest/download/QuranGuides.apk">↓ تنزيل التطبيق الآن</a>
+     <a class="btn btn-outline" href="#about">اكتشف التطبيق</a>
+    </div>
+   </div>
+
+   <div class="visual" aria-label="أيقونة التطبيق">
+    <div class="orbit">
+     <div class="moon"></div>
+     <img class="app-icon" src="icon.png" alt="أيقونة التطبيق">
+     <span class="spark s1">✧</span>
+     <span class="spark s2">✦</span>
+    </div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+ <section id="about">
+  <div class="container">
+   <h2 class="section-title">عن التطبيق</h2>
+   <p class="section-sub">معرفة نافعة في تجربة رقمية هادئة ومنظمة.</p>
+   <div class="about-card">
+    <p>
+     يضم التطبيق مادة من كتاب
+     <strong>أضواء البيان في إيضاح القرآن بالقرآن</strong>
+     للعلامة محمد الأمين الشنقيطي رحمه الله،
+     الجزء الثالث، ويقدمها في واجهة عربية سهلة الاستخدام.
+    </p>
+   </div>
+  </div>
+ </section>
+
+ <section style="background:#f0e8dc">
+  <div class="container">
+   <h2 class="section-title">مميزات التطبيق</h2>
+   <p class="section-sub">أدوات عملية تجعل القراءة والوصول إلى المحتوى أكثر سهولة.</p>
+
+   <div class="features">
+    <article class="feature">
+     <div class="feature-icon">◈</div>
+     <div><h3>يعمل دون إنترنت</h3><p>يمكنك استخدام التطبيق دون الحاجة إلى اتصال دائم بالشبكة.</p></div>
+    </article>
+    <article class="feature">
+     <div class="feature-icon">⌕</div>
+     <div><h3>الفهرس والبحث</h3><p>تنظيم يساعدك على الوصول إلى المواضع المطلوبة.</p></div>
+    </article>
+    <article class="feature">
+     <div class="feature-icon">▤</div>
+     <div><h3>حفظ موضع القراءة</h3><p>تابع قراءتك من الموضع الذي توقفت عنده.</p></div>
+    </article>
+    <article class="feature">
+     <div class="feature-icon">A</div>
+     <div><h3>التحكم في الخط</h3><p>تكبير الخط لتناسب القراءة احتياجاتك.</p></div>
+    </article>
+    <article class="feature">
+     <div class="feature-icon">↗</div>
+     <div><h3>النسخ والمشاركة</h3><p>أدوات تسهّل نسخ النص ومشاركة ما تحتاج إليه.</p></div>
+    </article>
+    <article class="feature">
+     <div class="feature-icon">☾</div>
+     <div><h3>واجهة مريحة</h3><p>تصميم عربي واضح يركز على تجربة القراءة.</p></div>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="download" id="download">
+  <div class="container">
+   <h2 class="section-title">حمّل التطبيق الآن</h2>
+   <p class="section-sub">اجعل التطبيق قريبًا منك على هاتفك.</p>
+   <div class="download-actions">
+    <a class="btn btn-gold" href="https://github.com/GhayyathAI/QuranGuides-download/releases/latest/download/QuranGuides.apk">↓ تنزيل التطبيق الآن</a>
+    <a class="btn btn-outline" href="https://wa.me/967778480055" target="_blank" rel="noopener">التواصل عبر واتساب</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div>برمجة وتطوير: <strong>محمد عبد الرحمن غياث</strong></div>
+ <small>إن هذا القرآن يهدي للتي هي أقوم</small>
+</footer>
+</body>
+</html>
